@@ -355,6 +355,17 @@ body {
     margin-top: 3rem;
 }
 
+.projects-grid-single {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+}
+
+.projects-grid-single .project-card {
+    max-width: 500px;
+    width: 100%;
+}
+
 .project-card {
     background: white;
     border-radius: 16px;
